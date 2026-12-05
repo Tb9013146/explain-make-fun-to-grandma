@@ -1,0 +1,10 @@
+{
+  "bounty": "Explain make.fun to a Grandma",
+  "bounty_url": "https://make.fun/bounty/u-kiencx-explain-make-fun-to-a-grandma-61a5cf38",
+  "repo": "https://github.com/Tb9013146/explain-make-fun-to-grandma",
+  "entry": "main.py",
+  "command": "python3 main.py",
+  "output": "Grandma, make.fun is like a village fair: people build little games and tools, show them off, and everyone votes for the best. Winners share a small prize pot. You just watch, vote, and enjoy the show.",
+  "exit_code": 0,
+  "transcript": "session.md"
+}
