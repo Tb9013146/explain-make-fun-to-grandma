@@ -1,0 +1,1 @@
+print("Grandma, make.fun is like a village fair: people build little games and tools, show them off, and everyone votes for the best. Winners share a small prize pot. You just watch, vote, and enjoy the show.")
